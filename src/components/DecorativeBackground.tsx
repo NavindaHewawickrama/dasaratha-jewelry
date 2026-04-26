@@ -1,5 +1,5 @@
-
 import { useTheme } from '../context/ThemeContext'
+
 interface DecoWord {
     text: string
     sinhala?: boolean
@@ -9,6 +9,7 @@ interface DecoWord {
     rotate: string
     opacity: number
 }
+
 const lightWords: DecoWord[] = [
     {
         text: 'ආයුබෝවන්',
@@ -17,7 +18,7 @@ const lightWords: DecoWord[] = [
         left: '3%',
         size: 'text-6xl md:text-8xl',
         rotate: '-12deg',
-        opacity: 0.04,
+        opacity: 0.06,
     },
     {
         text: 'SERENDIB',
@@ -25,7 +26,7 @@ const lightWords: DecoWord[] = [
         left: '65%',
         size: 'text-5xl md:text-7xl',
         rotate: '8deg',
-        opacity: 0.05,
+        opacity: 0.07,
     },
     {
         text: 'ශ්‍රී ලංකා',
@@ -34,7 +35,7 @@ const lightWords: DecoWord[] = [
         left: '80%',
         size: 'text-4xl md:text-6xl',
         rotate: '-90deg',
-        opacity: 0.04,
+        opacity: 0.06,
     },
     {
         text: 'HERITAGE',
@@ -42,7 +43,7 @@ const lightWords: DecoWord[] = [
         left: '2%',
         size: 'text-7xl md:text-9xl',
         rotate: '90deg',
-        opacity: 0.03,
+        opacity: 0.05,
     },
     {
         text: 'සාම්ප්‍රදායික',
@@ -51,7 +52,7 @@ const lightWords: DecoWord[] = [
         left: '50%',
         size: 'text-5xl md:text-7xl',
         rotate: '-5deg',
-        opacity: 0.04,
+        opacity: 0.06,
     },
     {
         text: 'WELCOME',
@@ -59,7 +60,7 @@ const lightWords: DecoWord[] = [
         left: '10%',
         size: 'text-6xl md:text-8xl',
         rotate: '15deg',
-        opacity: 0.04,
+        opacity: 0.06,
     },
     {
         text: 'ස්වර්ණාභරණ',
@@ -68,7 +69,7 @@ const lightWords: DecoWord[] = [
         left: '70%',
         size: 'text-4xl md:text-6xl',
         rotate: '-8deg',
-        opacity: 0.05,
+        opacity: 0.07,
     },
     {
         text: 'CRAFT',
@@ -76,7 +77,7 @@ const lightWords: DecoWord[] = [
         left: '5%',
         size: 'text-8xl md:text-[10rem]',
         rotate: '-3deg',
-        opacity: 0.03,
+        opacity: 0.05,
     },
     {
         text: 'උරුමය',
@@ -85,7 +86,7 @@ const lightWords: DecoWord[] = [
         left: '40%',
         size: 'text-5xl md:text-7xl',
         rotate: '12deg',
-        opacity: 0.04,
+        opacity: 0.06,
     },
     {
         text: 'JEWELS',
@@ -93,7 +94,7 @@ const lightWords: DecoWord[] = [
         left: '75%',
         size: 'text-6xl md:text-8xl',
         rotate: '-15deg',
-        opacity: 0.04,
+        opacity: 0.06,
     },
     {
         text: 'රන්',
@@ -102,7 +103,7 @@ const lightWords: DecoWord[] = [
         left: '15%',
         size: 'text-7xl md:text-9xl',
         rotate: '5deg',
-        opacity: 0.03,
+        opacity: 0.05,
     },
     {
         text: 'AYUBOWAN',
@@ -110,7 +111,7 @@ const lightWords: DecoWord[] = [
         left: '55%',
         size: 'text-5xl md:text-7xl',
         rotate: '-10deg',
-        opacity: 0.05,
+        opacity: 0.07,
     },
     {
         text: 'නිර්මාණ',
@@ -119,7 +120,7 @@ const lightWords: DecoWord[] = [
         left: '35%',
         size: 'text-4xl md:text-5xl',
         rotate: '20deg',
-        opacity: 0.03,
+        opacity: 0.05,
     },
     {
         text: 'SRI LANKA',
@@ -127,7 +128,7 @@ const lightWords: DecoWord[] = [
         left: '25%',
         size: 'text-4xl md:text-6xl',
         rotate: '-18deg',
-        opacity: 0.04,
+        opacity: 0.06,
     },
     {
         text: 'WANAKKAM',
@@ -135,9 +136,10 @@ const lightWords: DecoWord[] = [
         left: '8%',
         size: 'text-5xl md:text-7xl',
         rotate: '7deg',
-        opacity: 0.04,
+        opacity: 0.06,
     },
 ]
+
 const darkWords: DecoWord[] = [
     {
         text: 'යක්ෂ',
@@ -146,7 +148,7 @@ const darkWords: DecoWord[] = [
         left: '5%',
         size: 'text-7xl md:text-9xl',
         rotate: '-10deg',
-        opacity: 0.04,
+        opacity: 0.06,
     },
     {
         text: 'RAKSHA',
@@ -154,7 +156,7 @@ const darkWords: DecoWord[] = [
         left: '70%',
         size: 'text-6xl md:text-8xl',
         rotate: '12deg',
-        opacity: 0.04,
+        opacity: 0.06,
     },
     {
         text: 'මුහුණු',
@@ -163,7 +165,7 @@ const darkWords: DecoWord[] = [
         left: '85%',
         size: 'text-5xl md:text-7xl',
         rotate: '-90deg',
-        opacity: 0.03,
+        opacity: 0.05,
     },
     {
         text: 'MASKS',
@@ -171,7 +173,7 @@ const darkWords: DecoWord[] = [
         left: '3%',
         size: 'text-8xl md:text-[10rem]',
         rotate: '90deg',
-        opacity: 0.03,
+        opacity: 0.05,
     },
     {
         text: 'සන්නි',
@@ -180,7 +182,7 @@ const darkWords: DecoWord[] = [
         left: '45%',
         size: 'text-5xl md:text-7xl',
         rotate: '-6deg',
-        opacity: 0.04,
+        opacity: 0.06,
     },
     {
         text: 'KOLAM',
@@ -188,7 +190,7 @@ const darkWords: DecoWord[] = [
         left: '15%',
         size: 'text-6xl md:text-8xl',
         rotate: '8deg',
-        opacity: 0.04,
+        opacity: 0.06,
     },
     {
         text: 'දේවාල',
@@ -197,7 +199,7 @@ const darkWords: DecoWord[] = [
         left: '65%',
         size: 'text-5xl md:text-7xl',
         rotate: '-12deg',
-        opacity: 0.04,
+        opacity: 0.06,
     },
     {
         text: 'RITUAL',
@@ -205,7 +207,7 @@ const darkWords: DecoWord[] = [
         left: '80%',
         size: 'text-6xl md:text-8xl',
         rotate: '15deg',
-        opacity: 0.03,
+        opacity: 0.05,
     },
     {
         text: 'බලි',
@@ -214,7 +216,7 @@ const darkWords: DecoWord[] = [
         left: '10%',
         size: 'text-7xl md:text-9xl',
         rotate: '-5deg',
-        opacity: 0.04,
+        opacity: 0.06,
     },
     {
         text: 'DEMON',
@@ -222,7 +224,7 @@ const darkWords: DecoWord[] = [
         left: '50%',
         size: 'text-5xl md:text-7xl',
         rotate: '10deg',
-        opacity: 0.04,
+        opacity: 0.06,
     },
     {
         text: 'තෝවිල',
@@ -231,31 +233,59 @@ const darkWords: DecoWord[] = [
         left: '30%',
         size: 'text-4xl md:text-6xl',
         rotate: '-8deg',
-        opacity: 0.03,
+        opacity: 0.05,
     },
 ]
+
 export function DecorativeBackground() {
     const { theme } = useTheme()
     const words = theme === 'light' ? lightWords : darkWords
+
+    // Glass morphism gradient colors based on theme
+    const textColor = theme === 'light'
+        ? 'from-gold-500/20 via-gold-500/10 to-transparent'
+        : 'from-gold-500/30 via-gold-500/15 to-transparent'
+
     return (
-        <div
-            className="fixed inset-0 overflow-hidden pointer-events-none z-0"
-            aria-hidden="true"
-        >
-            {words.map((word, i) => (
-                <span
-                    key={i}
-                    className={`deco-text ${word.size} ${word.sinhala ? 'font-sinhala' : 'font-cheelaved'} text-silver-200 font-bold`}
-                    style={{
-                        top: word.top,
-                        left: word.left,
-                        transform: `rotate(${word.rotate})`,
-                        opacity: word.opacity,
-                    }}
-                >
-                    {word.text}
-                </span>
-            ))}
-        </div>
+        <>
+            {/* Decorative text layer */}
+            <div
+                className="fixed inset-0 overflow-hidden pointer-events-none z-0"
+                aria-hidden="true"
+            >
+                {words.map((word, i) => (
+                    <span
+                        key={i}
+                        className={`deco-text ${word.size} ${word.sinhala ? 'font-sinhala' : 'font-cheelaved'} font-bold bg-gradient-to-r ${textColor} bg-clip-text text-transparent`}
+                        style={{
+                            position: 'absolute',
+                            top: word.top,
+                            left: word.left,
+                            transform: `rotate(${word.rotate})`,
+                            opacity: word.opacity,
+                            whiteSpace: 'nowrap',
+                        }}
+                    >
+                        {word.text}
+                    </span>
+                ))}
+            </div>
+
+            {/* Glass blur background elements for depth */}
+            <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+                <div className={`absolute top-[10%] left-[5%] w-[300px] h-[300px] md:w-[500px] md:h-[500px] rounded-full ${theme === 'light'
+                        ? 'bg-gold-500/5 blur-3xl'
+                        : 'bg-gold-500/10 blur-3xl'
+                    }`} />
+                <div className={`absolute bottom-[20%] right-[10%] w-[400px] h-[400px] md:w-[600px] md:h-[600px] rounded-full ${theme === 'light'
+                        ? 'bg-amber-500/5 blur-3xl'
+                        : 'bg-amber-500/8 blur-3xl'
+                    }`} />
+                <div className={`absolute top-[50%] left-[50%] -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] md:w-[900px] md:h-[900px] rounded-full ${theme === 'light'
+                        ? 'bg-gold-500/3 blur-3xl'
+                        : 'bg-gold-500/5 blur-3xl'
+                    }`} />
+            </div>
+        </>
     )
 }
